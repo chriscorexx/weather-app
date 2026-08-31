@@ -38,7 +38,7 @@ weather-app/
 
 ```bash
 git clone https://github.com/chriscorexx/weather-app.git
-cd weather-app
+cd weather-app.
 ```
 
 ### 2. Configure the API
